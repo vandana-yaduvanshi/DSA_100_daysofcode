@@ -47,11 +47,6 @@ Each input has exactly one valid solution, and the same element cannot be used t
 - Nested loops
 - Index-based traversal
 
-**Source Code**  
-[day01/q1.c](day01/q1.c)
-
 **LeetCode Output Screenshot**
 
 ![LeetCode Output](day01/DSA_Q1b.png)
-
----
