@@ -1,14 +1,14 @@
 # 100 Days of C Programming and Data Structures
 
-**Name:** Vandana Yadav 
-**SAP ID:** 590029262 
-**Batch:** 78 
+*Name:* Vandana Yadav 
+*SAP ID:* 590029262 
+*Batch:* 78 
 
 ---
 
 ## Introduction
 
-This repository contains a structured, day-wise record of my work carried out as part of the **100 Days of C Programming and Data Structures & Algorithms (DSA)** practice initiative.
+This repository contains a structured, day-wise record of my work carried out as part of the *100 Days of C Programming and Data Structures & Algorithms (DSA)* practice initiative.
 
 The purpose of maintaining this repository is to apply theoretical concepts through implementation, improve logical reasoning, and develop familiarity with core data structures using the C programming language. All programs are organized by day and include corresponding output screenshots for verification.
 
@@ -18,19 +18,19 @@ The purpose of maintaining this repository is to apply theoretical concepts thro
 
 ### Task 1: Insertion of an Element in an Array
 
-**Description** 
-A C program has been implemented to insert a new element into an array at a specified **1-based position**. 
+*Description* 
+A C program has been implemented to insert a new element into an array at a specified *1-based position*. 
 To maintain array continuity, elements after the insertion position are shifted one index forward.
 
-**Concepts Applied**
+*Concepts Applied*
 - Arrays 
 - Index-based positioning 
 - Element shifting 
 
-**Source Code** 
+*Source Code* 
 [day01/DSA_Q1.c](day01/DSA_Q1.c)
 
-**Program Output**
+*Program Output*
 
 ![Program Output](day01/DSA_Q1.png)
 
@@ -38,16 +38,16 @@ To maintain array continuity, elements after the insertion position are shifted 
 
 ### Task 2: Two Sum Problem (LeetCode)
 
-**Description** 
+*Description* 
 Given an array of integers and a target value, the task is to determine two distinct indices whose elements add up to the given target. 
 The problem guarantees exactly one valid solution.
 
-**Concepts Applied**
+*Concepts Applied*
 - Array traversal 
 - Nested loops 
 - Index comparison 
 
-**Submission Output**
+*Submission Output*
 
 ![LeetCode Output](day01/DSA_Q2.png)
 
@@ -57,19 +57,19 @@ The problem guarantees exactly one valid solution.
 
 ### Task 1: Deletion of an Element from an Array
 
-**Description** 
-This program removes an element from an array using a given **1-based index**. 
+*Description* 
+This program removes an element from an array using a given *1-based index*. 
 After deletion, all subsequent elements are shifted left to preserve the array structure.
 
-**Concepts Applied**
+*Concepts Applied*
 - Arrays 
 - Sequential traversal 
 - Re-indexing elements 
 
-**Source Code** 
+*Source Code* 
 [day02/DSA_Q1.c](day02/DSA_Q1.c)
 
-**Program Output**
+*Program Output*
 
 ![Program Output](day02/DSA_Q1.png)
 
@@ -77,20 +77,20 @@ After deletion, all subsequent elements are shifted left to preserve the array s
 
 ### Task 2: Maximum Profit from Stock Prices (LeetCode)
 
-**Description** 
+*Description* 
 An array representing stock prices over consecutive days is provided. 
 The objective is to select a buying day and a later selling day such that the resulting profit is maximized. 
-If no profitable transaction is possible, the program returns `0`.
+If no profitable transaction is possible, the program returns 0.
 
-**Concepts Applied**
+*Concepts Applied*
 - Greedy method 
 - Single-pass iteration 
 - Conditional profit evaluation 
 
-**Source Code** 
+*Source Code* 
 [day02/DSA_Q2.c](day02/DSA_Q2.c)
 
-**Submission Output**
+*Submission Output*
 
 ![LeetCode Output](day02/DSA_Q2.png)
 
@@ -100,22 +100,99 @@ If no profitable transaction is possible, the program returns `0`.
 
 ### Task: Logical Problem Solving with Platform Verification
 
-**Description** 
+*Description* 
 The focus of Day 03 is on solving a logic-based problem using C. 
 The solution is implemented and tested locally, and correctness is verified through submission on an external coding platform.
 
-**Concepts Applied**
+*Concepts Applied*
 - Loop-based logic 
 - Conditional statements 
 - Stepwise computation 
 
-**Source Code** 
+*Source Code* 
 [day03/DSA_Q1.c](day03/DSA_Q1.c)
 
-**Program Output**
+*Program Output*
 
 ![Program Output](day03/DSA_Q1.png)
 
-**Platform Submission Output (GeeksforGeeks)**
+*Platform Submission Output (GeeksforGeeks)*
 
 ![Submission Output](day03/DSA_Q2.png)
+
+---
+
+## Day 04
+
+### Task: Reverse an Array Using Two-Pointer Technique
+
+*Description* 
+This task involves reversing an array of integers *in-place* using the two-pointer approach. 
+Elements at the beginning and end of the array are swapped until the entire array is reversed.
+
+*Concepts Applied*
+- Arrays 
+- Two-pointer technique 
+- In-place modification 
+
+*Source Code* 
+[day04/DSA_Q1.c](day04/DSA_Q1.c)
+
+*Program Output*
+
+![Program Output](day04/DSA_Q1.png)
+
+---
+
+### Task 2: Remove Element from Array (LeetCode)
+
+*Description* 
+Given an integer array and a value, all occurrences of the given value are removed *in-place*. 
+The final result contains only the elements not equal to the specified value.
+
+*Concepts Applied*
+- Arrays 
+- Conditional filtering 
+- In-place updates 
+
+*Submission Output*
+
+![LeetCode Output](day04/DSA_Q2.png)
+
+---
+
+## Day 05
+
+### Task 1: Merging Two Sorted Data Sets
+
+*Description* 
+Two separately sorted integer arrays are provided. 
+The objective is to merge both arrays into a single sorted sequence while preserving the correct order of elements.
+
+*Concepts Applied*
+- Arrays 
+- Two-pointer traversal 
+- Merging logic 
+*Source Code* 
+[day05/DSA_Q1.c](day05/DSA_Q1.c)
+
+*Program Output*
+
+![Program Output](day05/DSA_Q1.png)
+
+---
+
+### Task 2: Merging Sorted Arrays (LeetCode)
+
+*Description* 
+Two sorted arrays are given along with their respective sizes. 
+The task is to merge both arrays so that the final result is stored in the first array in non-decreasing order.
+
+*Concepts Applied*
+- Arrays 
+- In-place merging 
+- Pointer-based traversal 
+
+*Submission Output*
+
+![LeetCode Output](day05/DSA_Q2.jpg)
