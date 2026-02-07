@@ -196,7 +196,7 @@ The task is to merge both arrays so that the final result is stored in the first
 
 **Submission Output**
 
-![LeetCode Output](day05/DSA_Q2.jpg)
+![LeetCode Output](day05/DSA_Q2.png)
 ---
 
 ## Day 06
