@@ -235,3 +235,40 @@ Zero values are moved to the end of the array during the same traversal.
 **Submission Output**
 
 ![LeetCode Output](day06/DSA_Q2.png)
+---
+
+## Day 07
+
+### Task 1: Fibonacci Number Using Recursive Approach
+
+**Description** 
+In this task, the Fibonacci number is computed by defining a recursive function that calls itself to evaluate previous terms of the sequence. 
+The recursion terminates when the input reaches the base cases, where the values are directly returned.
+
+**Concepts Applied**
+- Recursion 
+- Function definition 
+- Sequence evaluation 
+
+**Source Code** 
+[day07/DSA_Q1.c](day07/DSA_Q1.c)
+
+**Program Output**
+
+![Program Output](day07/DSA_Q1.png)
+
+---
+
+### Task 2: Fibonacci Number Calculation (LeetCode)
+
+**Description** 
+This problem involves calculating the n-th term of the Fibonacci sequence using its standard mathematical definition. 
+The solution demonstrates the use of recursive logic to generate values based on previously computed terms.
+
+**Concepts Applied**
+- Recursive computation 
+- Mathematical sequences 
+
+**Submission Output**
+
+![LeetCode Output](day07/DSA_Q2.png)
