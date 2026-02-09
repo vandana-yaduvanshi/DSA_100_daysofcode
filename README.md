@@ -309,4 +309,4 @@ The implementation demonstrates how recursive evaluation builds the final result
 
 **Submission Output**
 
-![LeetCode Output](day08/DSA_Q2.png
+![LeetCode Output](day08/DSA_Q2.png)
