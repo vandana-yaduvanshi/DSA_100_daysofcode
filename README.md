@@ -272,3 +272,41 @@ The solution demonstrates the use of recursive logic to generate values based on
 **Submission Output**
 
 ![LeetCode Output](day07/DSA_Q2.png)
+
+---
+
+## Day 08
+
+### Task 1: Fibonacci Number Using Recursion
+
+**Description** 
+A recursive approach is used to compute the Fibonacci number by breaking the problem into smaller subproblems based on the sequence definition. 
+The function evaluates results for decreasing values of `n` until predefined base conditions are reached.
+
+**Concepts Applied**
+- Recursion 
+- Function call stack 
+- Mathematical sequence logic 
+
+**Source Code** 
+[day08/DSA_Q1.c](day08/DSA_Q1.c)
+
+**Program Output**
+
+![Program Output](day08/DSA_Q1.png)
+
+---
+
+### Task 2: Fibonacci Number Calculation (LeetCode)
+
+**Description** 
+This task involves calculating the n-th Fibonacci number using the standard recurrence relation defined for the sequence. 
+The implementation demonstrates how recursive evaluation builds the final result from previously computed values.
+
+**Concepts Applied**
+- Recursive evaluation 
+- Sequence computation 
+
+**Submission Output**
+
+![LeetCode Output](day08/DSA_Q2.png
