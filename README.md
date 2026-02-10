@@ -310,3 +310,80 @@ The implementation demonstrates how recursive evaluation builds the final result
 **Submission Output**
 
 ![LeetCode Output](day08/DSA_Q2.png)
+
+---
+
+## Day 09
+
+### Task 1: String Reversal (Mirror Representation)
+
+**Description** 
+In this task, the characters of a given string are rearranged so that their order is completely reversed. 
+The transformation results in a mirror version of the original string.
+
+**Concepts Applied**
+- Strings 
+- Character indexing 
+- Iterative traversal 
+
+**Source Code** 
+[day09/DSA_Q1.c](day09/DSA_Q1.c)
+
+**Program Output**
+
+![Program Output](day09/DSA_Q1.png)
+
+---
+
+### Task 2: Reverse String In-Place (LeetCode)
+
+**Description** 
+The input character array is modified directly by exchanging characters from opposite ends. 
+This ensures the string is reversed without using additional memory.
+
+**Concepts Applied**
+- Two-pointer approach 
+- In-place processing 
+
+**Submission Output**
+
+![LeetCode Output](day09/DSA_Q2.png)
+
+---
+
+## Day 10
+
+### Task 1: Palindrome Check Using Two Pointers
+
+**Description** 
+The string is examined by comparing characters from the start and end positions simultaneously. 
+If all corresponding characters match, the string is confirmed as a palindrome.
+
+**Concepts Applied**
+- Strings 
+- Two-pointer comparison 
+- Conditional evaluation 
+
+**Source Code** 
+[day10/DSA_Q1.c](day10/DSA_Q1.c)
+
+**Program Output**
+
+![Program Output](day10/DSA_Q1.png)
+
+---
+
+### Task 2: Intersection of Two Arrays (LeetCode)
+
+**Description** 
+This task identifies common elements between two integer arrays while considering the number of occurrences. 
+The resulting array contains only elements present in both input arrays.
+
+**Concepts Applied**
+- Arrays 
+- Element comparison 
+- Frequency handling 
+
+**Submission Output**
+
+![LeetCode Output](day10/DSA_Q2.png)
