@@ -579,3 +579,43 @@ The implementation modifies the matrix in-place while preserving constant extra 
 **Submission Output**
 
 ![LeetCode Output](day15/DSA_Q2.png)
+---
+
+## Day 16
+
+### Task 1: Counting Frequency of Array Elements
+
+**Description** 
+The array is processed to determine how many times each unique element occurs. 
+For every distinct value, its frequency is calculated and displayed in the format element:count.
+
+**Concepts Applied**
+- Arrays 
+- Element comparison 
+- Frequency tracking 
+- Nested iteration 
+
+**Source Code** 
+[day16/DSA_Q1.c](day16/DSA_Q1.c)
+
+**Program Output**
+
+![Program Output](day16/DSA_Q1.png)
+
+---
+
+### Task 2: Rotate Array (LeetCode 189)
+
+**Description** 
+The elements of the array are shifted to the right by k positions using an in-place approach. 
+The solution applies segment reversal to rearrange the elements efficiently.
+
+**Concepts Applied**
+- In-place array modification 
+- Reversal technique 
+- Index manipulation 
+
+**Submission Output**
+
+![LeetCode Output](day16/DSA_Q2.png)
+
